@@ -33,6 +33,7 @@ def parse_args(argv=None) -> argparse.Namespace:
 def setup_logging(verbose: bool) -> None:
     level = logging.DEBUG if verbose else logging.INFO
     logging.basicConfig(level=level, format="%(levelname)s: %(message)s")
+    print("Welcome to DevAsc!")
 
 
 def read_input(path: Optional[Path]) -> str:
