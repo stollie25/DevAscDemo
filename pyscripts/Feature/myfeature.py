@@ -92,3 +92,4 @@ if __name__ == "__main__":
     feature.save(demo_path)
     loaded = Feature.load(demo_path)
     print("Loaded from disk:", loaded.to_dict())
+    print("Welcome to DevAscDemo!")    
